@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- ===== SEO: Title, Description, Keywords ===== -->
+    <title>Lethium | Premium Shoe Polish & Furniture Polish Online</title>
+    <meta name="description" content="Buy Lethium shoe polish and furniture polish online. Black shoe polish and leather shoe polish for a mirror shine, plus lemon furniture polish for wood furniture and old scratched wood.">
+    <meta name="keywords" content="shoe polish, furniture polish, leather polish, wood polish, Lethium polish, black shoe polish, leather shoe polish, wood furniture polish, lemon furniture polish, Lethium shoe polish, best shoe polish for leather shoes, mirror shine shoe polish online, furniture polish for old scratched wood, how to polish wooden furniture at home, buy Lethium furniture polish online">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph (social sharing) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Lethium | Premium Shoe Polish & Furniture Polish Online">
+    <meta property="og:description" content="Mirror shine shoe polish and lemon furniture polish for wood. Buy Lethium polish online.">
+
+    <!-- Structured data for Google -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "name": "Lethium",
+          "email": "hello@lethium.com",
+          "telephone": "(555) 987-6543"
+        },
+        {
+          "@type": "Product",
+          "name": "Lethium Shoe Polish",
+          "description": "Black shoe polish and leather shoe polish with a mirror shine finish. Restores color and protects leather.",
+          "brand": { "@type": "Brand", "name": "Lethium" },
+          "offers": { "@type": "Offer", "price": "14.99", "priceCurrency": "USD", "availability": "https://schema.org/InStock" }
+        },
+        {
+          "@type": "Product",
+          "name": "Lethium Furniture Polish",
+          "description": "Lemon furniture polish for wood furniture. Fills micro-scratches on old scratched wood and leaves a satin finish.",
+          "brand": { "@type": "Brand", "name": "Lethium" },
+          "offers": { "@type": "Offer", "price": "18.99", "priceCurrency": "USD", "availability": "https://schema.org/InStock" }
+        }
+      ]
+    }
+    </script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* ---------- CSS RESET ---------- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, system-ui, sans-serif;
+        }
+
+        body {
+            background: #f8f5f0;
+            color: #2e241c;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        /* ---------- HEADER ---------- */
+        header {
+            background: #1f1812;
+            color: #f0e7de;
+            padding: 1rem 0;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-flex {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+
+        .brand h1 {
+            font-size: 2.2rem;
+            font-weight: 300;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: #e6d7c3;
+        }
+
+        .brand h1 span {
+            font-weight: 700;
+            color: #d4af37;
+        }
+
+        .brand .tagline {
+            font-size: 0.75rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: #b38b5d;
+            margin-top: -4px;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        nav a {
+            color: #f0e7de;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 1.05rem;
+            transition: color 0.2s;
+            padding-bottom: 4px;
+            border-bottom: 2px solid transparent;
+        }
+
+        nav a:hover {
+            color: #d4af37;
+            border-bottom-color: #d4af37;
+        }
+
+        /* ---------- HERO ---------- */
+        .hero {
+            background: linear-gradient(135deg, #4a3324 0%, #1f1812 100%);
+            color: #f5efe9;
+            padding: 4.5rem 0;
+            text-align: center;
+            border-bottom: 6px solid #d4af37;
+        }
+
+        .hero h2 {
+            font-size: 3rem;
+            font-weight: 300;
+            margin-bottom: 1rem;
+            letter-spacing: 1px;
+        }
+
+        .hero h2 .gold {
+            color: #d4af37;
+            font-weight: 600;
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            max-width: 760px;
+            margin: 0 auto 2rem;
+            opacity: 0.92;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #d4af37;
+            color: #1e1a16;
+            padding: 0.9rem 2.4rem;
+            border-radius: 40px;
+            text-decoration: none;
+            font-weight: 700;
+            letter-spacing: 0.8px;
+            text-transform: uppercase;
+            transition: all 0.3s;
+            border: 2px solid transparent;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        .btn:hover {
+            background: transparent;
+            border-color: #d4af37;
+            color: #d4af37;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.25);
+        }
+
+        /* ---------- PRODUCT SECTION ---------- */
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            font-weight: 300;
+            margin: 3rem 0 2rem;
+            color: #1f1812;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: #d4af37;
+            margin: 0.8rem auto 0;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 4rem;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 12px 28px rgba(0,0,0,0.08);
+            transition: transform 0.3s, box-shadow 0.3s;
+            display: flex;
+            flex-direction: column;
+            border: 1px solid #ede5db;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 24px 36px rgba(0,0,0,0.12);
+        }
+
+        .card-img {
+            height: 260px;
+            position: relative;
+            overflow: hidden;
+            background: #e9dfd3;
+        }
+
+        .card-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.4s ease;
+        }
+
+        .product-card:hover .card-img img {
+            transform: scale(1.08);
+        }
+
+        .card-img::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(31,24,18,0.0) 45%, rgba(31,24,18,0.45) 100%);
+            pointer-events: none;
+        }
+
+        .card-img .icon-badge {
+            position: absolute;
+            top: 12px;
+            right: 12px;
+            background: #d4af37;
+            color: #1e1a16;
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+            z-index: 2;
+        }
+
+        .card-content {
+            padding: 1.8rem 1.5rem 1.8rem;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card-content h3 {
+            font-size: 1.6rem;
+            font-weight: 600;
+            color: #1f1812;
+            margin-bottom: 0.5rem;
+        }
+
+        .card-content .subhead {
+            font-size: 0.9rem;
+            color: #b38b5d;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 0.8rem;
+        }
+
+        .card-content p {
+            color: #5a4a3e;
+            margin-bottom: 1.5rem;
+            font-size: 1rem;
+        }
+
+        .price {
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: #1f1812;
+            margin-bottom: 1.2rem;
+            margin-top: auto;
+        }
+
+        .card-btn {
+            background: #1f1812;
+            color: white;
+            border: none;
+            padding: 0.85rem 1.5rem;
+            border-radius: 40px;
+            font-weight: 600;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background 0.2s, color 0.2s, transform 0.2s;
+            width: 100%;
+            text-align: center;
+        }
+
+        .card-btn:hover {
+            background: #d4af37;
+            color: #1e1a16;
+            transform: scale(1.02);
+        }
+
+        /* ---------- ABOUT / SEO TEXT SECTION ---------- */
+        .about-section {
+            max-width: 900px;
+            margin: 0 auto 4rem;
+            text-align: center;
+        }
+
+        .about-section p {
+            color: #5a4a3e;
+            font-size: 1.05rem;
+            margin-bottom: 1rem;
+        }
+
+        /* ---------- REVIEWS SECTION ---------- */
+        .reviews-section {
+            background: #eae2d7;
+            padding: 3rem 2rem;
+            border-radius: 40px;
+            margin: 2rem 0 4rem;
+        }
+
+        .reviews-section .section-title {
+            margin-top: 0;
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.8rem;
+            margin-top: 2rem;
+        }
+
+        .review-card {
+            background: white;
+            padding: 1.8rem 1.6rem;
+            border-radius: 24px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+            border: 1px solid #ede5db;
+            transition: transform 0.25s;
+        }
+
+        .review-card:hover {
+            transform: translateY(-6px);
+        }
+
+        .stars {
+            color: #d4af37;
+            font-size: 1.1rem;
+            letter-spacing: 2px;
+            margin-bottom: 0.8rem;
+        }
+
+        .review-text {
+            color: #4a3f36;
+            font-style: italic;
+            margin-bottom: 1.2rem;
+            font-size: 0.98rem;
+        }
+
+        .reviewer {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+        }
+
+        .reviewer-avatar {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background: #d4af37;
+            color: #1e1a16;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1.1rem;
+        }
+
+        .reviewer-name {
+            font-weight: 700;
+            color: #1f1812;
+            font-size: 0.95rem;
+        }
+
+        .reviewer-role {
+            font-size: 0.8rem;
+            color: #8a7b6c;
+        }
+
+        /* ---------- FAQ SECTION ---------- */
+        .faq-section {
+            max-width: 900px;
+            margin: 0 auto 4rem;
+        }
+
+        .faq-section details {
+            background: white;
+            border: 1px solid #ede5db;
+            border-radius: 18px;
+            padding: 1.1rem 1.5rem;
+            margin-bottom: 1rem;
+            box-shadow: 0 6px 16px rgba(0,0,0,0.05);
+        }
+
+        .faq-section summary {
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 1.1rem;
+            color: #1f1812;
+        }
+
+        .faq-section details[open] summary {
+            color: #b38b5d;
+            margin-bottom: 0.7rem;
+        }
+
+        .faq-section details p {
+            color: #5a4a3e;
+        }
+
+        /* ---------- PYTHON DEMO ---------- */
+        .py-demo {
+            background: #eae2d7;
+            padding: 2.5rem 2rem;
+            border-radius: 40px;
+            margin: 2rem 0 4rem;
+            text-align: center;
+            box-shadow: inset 0 0 0 1px rgba(255,255,255,0.7), 0 8px 16px rgba(0,0,0,0.05);
+            border: 1px solid #d4af37;
+        }
+
+        .py-demo h3 {
+            font-size: 2rem;
+            font-weight: 400;
+            margin-bottom: 0.5rem;
+        }
+
+        .py-demo h3 i {
+            color: #d4af37;
+            margin-right: 8px;
+        }
+
+        .py-demo p {
+            max-width: 700px;
+            margin: 0 auto 1.5rem;
+            color: #1f1812;
+        }
+
+        .py-controls {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .py-controls select,
+        .py-controls button {
+            padding: 0.8rem 1.8rem;
+            border-radius: 40px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            border: none;
+        }
+
+        .py-controls select {
+            background: white;
+            color: #1f1812;
+            border: 2px solid #d4af37;
+        }
+
+        .py-controls button {
+            background: #1f1812;
+            color: white;
+            transition: all 0.2s;
+        }
+
+        .py-controls button:hover {
+            background: #d4af37;
+            color: #1e1a16;
+        }
+
+        #pythonOutput {
+            background: #1f1812;
+            color: #e6d7c3;
+            padding: 1rem 1.8rem;
+            border-radius: 40px;
+            font-family: 'Courier New', monospace;
+            font-weight: 500;
+            display: inline-block;
+            min-width: 260px;
+            margin-top: 1.2rem;
+            border-left: 6px solid #d4af37;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+
+        /* ---------- FOOTER ---------- */
+        footer {
+            background: #1a130e;
+            color: #bfb0a0;
+            padding: 2.5rem 0;
+            text-align: center;
+            border-top: 6px solid #d4af37;
+        }
+
+        footer .brand-small {
+            font-size: 1.8rem;
+            font-weight: 300;
+            letter-spacing: 3px;
+            color: #d4af37;
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+        }
+
+        footer p {
+            font-size: 0.95rem;
+            max-width: 700px;
+            margin: 0.5rem auto;
+        }
+
+        footer i {
+            color: #d4af37;
+            margin: 0 6px;
+        }
+
+        /* ---------- RESPONSIVE ---------- */
+        @media (max-width: 700px) {
+            .header-flex {
+                flex-direction: column;
+                gap: 0.8rem;
+            }
+            .brand h1 {
+                font-size: 1.7rem;
+            }
+            nav ul {
+                gap: 1.2rem;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            .hero h2 {
+                font-size: 2.2rem;
+            }
+            .section-title {
+                font-size: 2rem;
+            }
+            .card-img {
+                height: 210px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ============ HEADER ============ -->
+    <header>
+        <div class="container header-flex">
+            <div class="brand">
+                <h1>LE<span>THIUM</span></h1>
+                <div class="tagline">Shoe Polish & Furniture Polish</div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#reviews">Reviews</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#python-demo">Shine Calculator</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+        <div class="container">
+            <h2>Premium <span class="gold">Shoe Polish</span> & <span class="gold">Furniture Polish</span> by Lethium</h2>
+            <p>Lethium polish brings a mirror shine to leather shoes and a rich, protected finish to wood furniture. Buy Lethium shoe polish and furniture polish online.</p>
+            <a href="#products" class="btn">Explore Collection</a>
+        </div>
+    </section>
+
+    <!-- ============ PRODUCTS ============ -->
+    <div class="container" id="products">
+        <h2 class="section-title">Our Polish Products</h2>
+        <div class="products-grid">
+
+            <!-- Shoe Polish -->
+            <div class="product-card">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=800&q=80" alt="Lethium mirror shine shoe polish for leather shoes" loading="lazy">
+                    <div class="icon-badge"><i class="fas fa-shoe-prints"></i></div>
+                </div>
+                <div class="card-content">
+                    <h3>Lethium Shoe Polish</h3>
+                    <div class="subhead">Black shoe polish • Leather shoe polish</div>
+                    <p>The best shoe polish for leather shoes. Our black shoe polish and neutral formulas restore color, protect leather, and give a mirror shine shoe polish finish. Order Lethium shoe polish online today.</p>
+                    <div class="price">$14.99</div>
+                    <button class="card-btn" onclick="addToCart('Lethium Shoe Polish')">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Furniture Polish -->
+            <div class="product-card">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=800&q=80" alt="Lethium lemon furniture polish for wood furniture" loading="lazy">
+                    <div class="icon-badge"><i class="fas fa-chair"></i></div>
+                </div>
+                <div class="card-content">
+                    <h3>Lethium Furniture Polish</h3>
+                    <div class="subhead">Lemon furniture polish • Wood furniture polish</div>
+                    <p>A wood polish that enhances natural grain, fills micro-scratches, and leaves a protective satin barrier. Ideal furniture polish for old scratched wood. Buy Lethium furniture polish online.</p>
+                    <div class="price">$18.99</div>
+                    <button class="card-btn" onclick="addToCart('Lethium Furniture Polish')">Add to Cart</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ============ ABOUT / SEO TEXT ============ -->
+    <div class="container">
+        <div class="about-section">
+            <h2 class="section-title">Why Choose Lethium Polish?</h2>
+            <p>Lethium is a premium polish brand made for people who care about the details. Our leather polish protects and shines every pair of shoes, while our wood polish keeps tables, chairs and cabinets looking new.</p>
+            <p>Whether you need black shoe polish, leather shoe polish, wood furniture polish or lemon furniture polish, Lethium has a formula that is easy to apply and long lasting.</p>
+        </div>
+    </div>
+
+    <!-- ============ REVIEWS SECTION ============ -->
+    <div class="container" id="reviews">
+        <div class="reviews-section">
+            <h2 class="section-title">What Our Customers Say</h2>
+            <div class="reviews-grid">
+
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"Lethium shoe polish gave my leather oxfords a mirror finish I've never achieved before. Absolutely brilliant!"</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">AR</div>
+                        <div>
+                            <div class="reviewer-name">Ayesha R.</div>
+                            <div class="reviewer-role">Verified Buyer — Shoe Polish</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"My antique dining table looks brand new. The furniture polish brought back the rich wood grain instantly."</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">MK</div>
+                        <div>
+                            <div class="reviewer-name">Muhammad K.</div>
+                            <div class="reviewer-role">Verified Buyer — Furniture Polish</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="stars">★★★★☆</div>
+                    <p class="review-text">"Great value for money. The shoe polish lasts long and doesn't leave any greasy residue. Highly recommended."</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">SH</div>
+                        <div>
+                            <div class="reviewer-name">Sara H.</div>
+                            <div class="reviewer-role">Verified Buyer — Shoe Polish</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"I use Lethium furniture polish on all my wooden pieces. The lemon scent is refreshing and the shine is unbeatable."</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">FA</div>
+                        <div>
+                            <div class="reviewer-name">Fatima A.</div>
+                            <div class="reviewer-role">Verified Buyer — Furniture Polish</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"Best shoe polish I've ever used. My leather boots look like they just came out of the store."</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">UB</div>
+                        <div>
+                            <div class="reviewer-name">Usman B.</div>
+                            <div class="reviewer-role">Verified Buyer — Shoe Polish</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="stars">★★★★☆</div>
+                    <p class="review-text">"The furniture polish works wonders on old scratched tables. It fills minor scratches and leaves a lovely satin finish."</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">NZ</div>
+                        <div>
+                            <div class="reviewer-name">Nadia Z.</div>
+                            <div class="reviewer-role">Verified Buyer — Furniture Polish</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- ============ FAQ (long tail keywords) ============ -->
+    <div class="container" id="faq">
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <div class="faq-section">
+
+            <details>
+                <summary>What is the best shoe polish for leather shoes?</summary>
+                <p>Lethium shoe polish is made for leather. Our black shoe polish and neutral leather shoe polish restore color, protect the leather and give a long-lasting shine without a greasy residue.</p>
+            </details>
+
+            <details>
+                <summary>Where can I buy mirror shine shoe polish online?</summary>
+                <p>You can buy Lethium mirror shine shoe polish online right here on this page. Click "Add to Cart" on the Lethium Shoe Polish card to order.</p>
+            </details>
+
+            <details>
+                <summary>Which furniture polish is best for old scratched wood?</summary>
+                <p>Lethium lemon furniture polish fills micro-scratches, enhances the natural wood grain and leaves a protective satin finish, which makes it a good choice for old scratched wood.</p>
+            </details>
+
+            <details>
+                <summary>How to polish wooden furniture at home?</summary>
+                <p>Wipe the surface with a soft dry cloth to remove dust. Apply a small amount of Lethium furniture polish on a clean cloth and rub gently along the wood grain. Let it sit for a minute, then buff with a dry cloth until it shines.</p>
+            </details>
+
+            <details>
+                <summary>How can I buy Lethium furniture polish online?</summary>
+                <p>Scroll to the Lethium Furniture Polish card in our products section and click "Add to Cart". You can also contact us at hello@lethium.com for bulk orders.</p>
+            </details>
+
+        </div>
+    </div>
+
+    <!-- ============ PYTHON SHINE CALCULATOR ============ -->
+    <div class="container" id="python-demo">
+        <div class="py-demo">
+            <h3><i class="fab fa-python"></i> Python-Powered Shine Calculator</h3>
+            <p>Our backend uses <strong>Python (Flask)</strong> to calculate the perfect shine index. Choose a product and click to call the Python API.</p>
+            <div class="py-controls">
+                <select id="productSelect">
+                    <option value="shoe">Shoe Polish</option>
+                    <option value="furniture">Furniture Polish</option>
+                </select>
+                <button id="calculateBtn">Calculate Shine (Python API)</button>
+            </div>
+            <div id="pythonOutput">Awaiting calculation...</div>
+        </div>
+    </div>
+
+    <!-- ============ FOOTER ============ -->
+    <footer id="contact">
+        <div class="container">
+            <div class="brand-small">LETHIUM</div>
+            <p><i class="fas fa-map-pin"></i> 123 Polish Lane, Suite 7, Leatherwood, CA</p>
+            <p><i class="fas fa-phone-alt"></i> (555) 987-6543 &nbsp;|&nbsp; <i class="fas fa-envelope"></i> hello@lethium.com</p>
+            <p>Lethium polish: shoe polish, leather polish, furniture polish and wood polish. Buy Lethium shoe polish and Lethium furniture polish online.</p>
+            <p>© 2025 Lethium — Shoe Polish & Furniture Polish. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- ============ JAVASCRIPT ============ -->
+    <script>
+        function addToCart(productName) {
+            alert(productName + ' added to your cart! (Demo)');
+        }
+
+        const calculateBtn = document.getElementById('calculateBtn');
+        const pythonOutput = document.getElementById('pythonOutput');
+        const productSelect = document.getElementById('productSelect');
+
+        calculateBtn.addEventListener('click', async () => {
+            const product = productSelect.value;
+            pythonOutput.textContent = '🐍 Calling Python backend...';
+
+            try {
+                const response = await fetch('http://127.0.0.1:5000/calculate', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ product: product })
+                });
+
+                if (!response.ok) throw new Error('Server error');
+                const data = await response.json();
+
+                pythonOutput.textContent = `🐍 ${data.message} | Shine Index: ${data.shine_index}%`;
+                pythonOutput.style.backgroundColor = '#d4af37';
+                pythonOutput.style.color = '#1e1a16';
+                setTimeout(() => {
+                    pythonOutput.style.backgroundColor = '#1f1812';
+                    pythonOutput.style.color = '#e6d7c3';
+                }, 800);
+
+            } catch (error) {
+                const fallback = {
+                    shoe: 'Shoe polish shine index = 95% (Mirror finish)',
+                    furniture: 'Furniture polish shine index = 88% (Satin glow)'
+                };
+                pythonOutput.textContent = '🐍 Python says: ' + fallback[product] + ' [offline fallback]';
+                console.warn('Python backend not reachable, using fallback.', error);
+            }
+        });
+
+        document.querySelectorAll('nav a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href'))?.scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+
+        document.querySelector('.hero .btn')?.addEventListener('click', function(e) {
+            e.preventDefault();
+            document.querySelector('#products')?.scrollIntoView({ behavior: 'smooth' });
+        });
+
+        window.addEventListener('load', () => {
+            pythonOutput.textContent = '🐍 Ready — click "Calculate Shine" to call Python API';
+        });
+    </script>
+</body>
+</html>
